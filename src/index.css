@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+/* Importación de los estilos de la librería de calendario */
+@import "react-big-calendar/lib/css/react-big-calendar.css";
+
+/* Tus estilos personalizados para el tema oscuro */
+.my-custom-calendar { color: white !important; }
+.my-custom-calendar .rbc-month-view { background-color: #111827 !important; border: 1px solid #1f2937 !important; }
+.my-custom-calendar .rbc-header { background-color: #1f2937 !important; border-bottom: 1px solid #374151 !important; color: #9ca3af !important; }
+.my-custom-calendar .rbc-day-bg { border-left: 1px solid #1f2937 !important; }
+.my-custom-calendar .rbc-event { background-color: #2563eb !important; border: none !important; border-radius: 4px; padding: 2px 5px; }
+.my-custom-calendar .rbc-toolbar button { color: white !important; background-color: #1f2937 !important; border: 1px solid #374151 !important; }
+.my-custom-calendar .rbc-off-range-bg { background-color: #030712 !important; }
